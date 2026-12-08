@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FF1F2633" />
+            <corners android:radius="28dp" />
+            <size android:width="250dp" android:height="56dp" />
+        </shape>
+    </item>
+    <item android:left="6dp" android:top="6dp" android:width="188dp" android:height="44dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FF3A4A66" />
+            <corners android:radius="22dp" />
+        </shape>
+    </item>
+    <item android:left="20dp" android:top="18dp" android:width="20dp" android:height="20dp"
+        android:drawable="@drawable/ic_sparkle" />
+    <item android:left="200dp" android:top="6dp" android:width="44dp" android:height="44dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FF4E7DD6" />
+            <corners android:radius="22dp" />
+        </shape>
+    </item>
+    <item android:left="211dp" android:top="17dp" android:width="22dp" android:height="22dp"
+        android:drawable="@drawable/ic_mic" />
+</layer-list>

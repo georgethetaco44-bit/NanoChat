@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name=".debug.ContextProbeActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.EngineProbeActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.AttachProbeActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.MultimodalProbeActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.SandboxProbeActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.OrchestratorProbeActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.MiniAppProbeActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.MiniAppBenchActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.MlKitUpgradeProbeActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.CodeModeProbeActivity"
+            android:exported="true" />
+    </application>
+</manifest>

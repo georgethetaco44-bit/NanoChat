@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">NanoChat</string>
+    <string name="widget_name">Ask Nano</string>
+    <string name="widget_description">Ask Gemini Nano from your home screen</string>
+    <string name="compact_widget_name">Ask Nano (Compact)</string>
+    <string name="compact_widget_description">Single-row Ask Nano search bar and voice shortcut</string>
+    <string name="tile_label">Ask Nano</string>
+    <string name="tile_subtitle">Gemini Nano</string>
+    <string name="process_text_label">Ask Nano</string>
+</resources>
